@@ -1,0 +1,3 @@
+[workspace]
+members = ["chapter5", "chapter6/client", "chapter6/server", "chapter6/listener", "chapter6/talker", "chapter7/pollserver", "chapter7/selectserver", "chapter7/broadcaster"]
+resolver = "3"
